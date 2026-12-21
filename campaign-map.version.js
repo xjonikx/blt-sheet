@@ -1,1 +1,1 @@
-window.bltMapVersion('E91E236263E611CF1DE4AC36','340E8A0BAFC5B8C7','ready');
+location.replace("https://xjonikx.github.io/BLTClans/campaign-map.html");
